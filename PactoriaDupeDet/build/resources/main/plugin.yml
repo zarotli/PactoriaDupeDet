@@ -1,0 +1,9 @@
+name: PactoriaDupeDet
+version: '1.0-SNAPSHOT'
+main: me.zarotli.pactoriadupedet.PactoriaDupeDet
+api-version: '1.20'
+
+commands:
+  Dupedet:
+    description: detects
+    usage: /command reload
